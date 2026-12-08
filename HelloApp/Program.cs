@@ -1,9 +1,15 @@
 ﻿namespace HelloApp;
 
-partial class Program
+public static partial class Program
 {
-    static void Main(string[] args)
+    private static void Main(string[] args)
     {
-        Console.WriteLine("Hello, World!");
+        //Console.WriteLine("Hello, World!");
+        //Variables();
+        //Datatypes();
+        //ShowNumericTypes();
+        //ShowStringType();
+        //SalesReport();
+        SalaryCalculator();
     }
 }
