@@ -29,7 +29,9 @@ public static partial class Program
         // Loops();
         // FizzBuzz();
         // LoopControlExamples();
-        LoopGame();
+        // LoopGame();
+        // Conversions();
+        ConvertToDateTime();
         #endregion
     }
 }
