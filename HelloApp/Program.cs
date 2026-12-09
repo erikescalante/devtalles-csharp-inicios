@@ -18,7 +18,9 @@ public static partial class Program
         // HandleNullables();
         // Operators();
         // Arrays();
-        InventoryManager();
+        // InventoryManager();
+        // ListDictionary();
+        
         
     }
 }
