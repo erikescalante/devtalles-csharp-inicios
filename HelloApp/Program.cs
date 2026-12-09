@@ -37,8 +37,11 @@ public static partial class Program
         // PrintMultiplicationTable(5, 10);
         // PrintMultiplicationTable(number:5, tableLimit:10); //Argumentos nombrados
         // PrintMultiplicationTable(tableLimit:10, number:5);
-        PrintFactorialTable(number: 20);
-
+        // PrintFactorialTable(number: 20);
+        // Tuples();
+        AnonymousFunctions();
+        
+        
         #endregion
     }
 }
