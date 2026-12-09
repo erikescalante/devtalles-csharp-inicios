@@ -31,7 +31,14 @@ public static partial class Program
         // LoopControlExamples();
         // LoopGame();
         // Conversions();
-        ConvertToDateTime();
+        // ConvertToDateTime();
+        // Functions();
+        // PrintMultiplicationTable(5);
+        // PrintMultiplicationTable(5, 10);
+        // PrintMultiplicationTable(number:5, tableLimit:10); //Argumentos nombrados
+        // PrintMultiplicationTable(tableLimit:10, number:5);
+        PrintFactorialTable(number: 20);
+
         #endregion
     }
 }
