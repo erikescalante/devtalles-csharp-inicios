@@ -4,15 +4,21 @@ public static partial class Program
 {
     private static void Main(string[] args)
     {
-        //Console.WriteLine("Hello, World!");
-        //Variables();
-        //Datatypes();
-        //ShowNumericTypes();
-        //ShowStringType();
-        //SalesReport();
+        // Console.WriteLine("Hello, World!");
+        // Variables();
+        // Datatypes();
+        // ShowNumericTypes();
+        // ShowStringType();
+        // SalesReport();
         // SalaryCalculator();
-        //ShowTime();
+        // ShowTime();
         // DaysOfLife();
-        DaysUntilNextBirthday();
+        // DaysUntilNextBirthday();
+        // TypeDifference();
+        // HandleNullables();
+        // Operators();
+        // Arrays();
+        InventoryManager();
+        
     }
 }
