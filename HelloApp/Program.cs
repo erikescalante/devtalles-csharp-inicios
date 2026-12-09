@@ -4,6 +4,7 @@ public static partial class Program
 {
     private static void Main(string[] args)
     {
+        #region Sección 2 
         // Console.WriteLine("Hello, World!");
         // Variables();
         // Datatypes();
@@ -20,7 +21,15 @@ public static partial class Program
         // Arrays();
         // InventoryManager();
         // ListDictionary();
-        DataStructures();
-        
+        // DataStructures();
+        // Generics();
+        #endregion
+        #region Sección 3
+        // Conditionals();
+        // Loops();
+        // FizzBuzz();
+        // LoopControlExamples();
+        LoopGame();
+        #endregion
     }
 }
