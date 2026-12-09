@@ -20,7 +20,7 @@ public static partial class Program
         // Arrays();
         // InventoryManager();
         // ListDictionary();
-        
+        DataStructures();
         
     }
 }
