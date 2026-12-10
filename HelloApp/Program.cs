@@ -39,7 +39,24 @@ public static partial class Program
         // PrintMultiplicationTable(tableLimit:10, number:5);
         // PrintFactorialTable(number: 20);
         // Tuples();
-        AnonymousFunctions();
+        // AnonymousFunctions();
+        #endregion
+        #region Sección 4
+        // TestingClass();
+        // Properties();
+        // Methods();
+        
+        // ObjectCreation();
+        // /*Forzar la recolección de basura*/
+        // GC.Collect(); 
+        // GC.WaitForPendingFinalizers(); // Ejecución de los finalizadores
+        
+        // ProductSalesDemo();
+        // BusFleet();
+        // Inheritance();
+        // AbstractClassExample();
+        // Visibility();
+        // ShowEmployeesInfo();
         
         
         #endregion
