@@ -57,8 +57,12 @@ public static partial class Program
         // AbstractClassExample();
         // Visibility();
         // ShowEmployeesInfo();
+        #endregion
+
+        #region MyRegion
+        HandleException();
         
-        
+
         #endregion
     }
 }
