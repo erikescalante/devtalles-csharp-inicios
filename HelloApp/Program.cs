@@ -61,7 +61,8 @@ public static partial class Program
 
         #region MyRegion
         // HandleException();
-        Collections();
+        // Collections();
+        Linq();
         
 
         #endregion
