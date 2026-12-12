@@ -60,7 +60,8 @@ public static partial class Program
         #endregion
 
         #region MyRegion
-        HandleException();
+        // HandleException();
+        Collections();
         
 
         #endregion
