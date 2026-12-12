@@ -52,6 +52,8 @@ public static class Program
             new() { CharacterId = 5, Power = 95 }
         ];
 
+        // Agrupar colecciones (GROUP BY)
+        
         var teamsQuery =
             (from c in characters 
             group c by c.Team into team 
@@ -61,13 +63,35 @@ public static class Program
         
         foreach (var team in teamsQuery)
         { 
-            WriteLine($"Equipo: {team.Key}");
-            foreach(var character in team) WriteLine($" - {character.Name}");
+            // WriteLine($"Equipo: {team.Key}");
+            // foreach(var character in team) WriteLine($" - {character.Name}");
         }
           
+        //Unir colecciones (JOIN)
+        var charactersWithAbilities =
+            from c in characters
+            join a in abilities on c.Id equals a.CharacterId
+            select new { c.Alias, c.Name, a.Description };
 
-
-        // WriteLine("Personajes y sus habilidades:");
+        var charactersWithAbilitiesMethod =
+            characters.Join(
+                inner: abilities,
+                outerKeySelector: c => c.Id,
+                innerKeySelector: a => a.CharacterId,
+                resultSelector: (c, a) => new
+                {
+                    Alias = c.Alias,
+                    Name = c.Name,
+                    Ability = a.Description
+                }
+                
+            );
+        
+        WriteLine("Personajes y sus habilidades:");
+        // foreach(var c in charactersWithAbilities) WriteLine($"{c.Alias} ({c.Name}) - {c.Description}");
+        foreach(var c in charactersWithAbilitiesMethod) WriteLine($"{c.Alias} ({c.Name}) - {c.Ability}");
+        
+        
 
         // WriteLine($"Poder total de todos los personajes: {totalPower}");
         // WriteLine($"Promedio de poder de los Avengers: {avengersPower:F2}");
