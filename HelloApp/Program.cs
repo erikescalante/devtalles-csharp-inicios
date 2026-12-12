@@ -63,8 +63,8 @@ public static partial class Program
         // HandleException();
         // Collections();
         // Linq();
-        LinqSimpleQueries();
-        
+        // LinqSimpleQueries();
+        AdvancedLinq.Program.AdvancedLinq();
 
         #endregion
     }
