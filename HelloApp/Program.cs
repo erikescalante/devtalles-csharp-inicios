@@ -64,8 +64,10 @@ public static partial class Program
         // Collections();
         // Linq();
         // LinqSimpleQueries();
-        AdvancedLinq.Program.AdvancedLinq();
-
+        // AdvancedLinq.Program.AdvancedLinq();
+        SalesAnalysis();
+        
+        
         #endregion
     }
 }
