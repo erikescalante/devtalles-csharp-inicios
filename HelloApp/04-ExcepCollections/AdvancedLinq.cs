@@ -87,14 +87,31 @@ public static class Program
                 
             );
         
-        WriteLine("Personajes y sus habilidades:");
+        // WriteLine("Personajes y sus habilidades:");
         // foreach(var c in charactersWithAbilities) WriteLine($"{c.Alias} ({c.Name}) - {c.Description}");
-        foreach(var c in charactersWithAbilitiesMethod) WriteLine($"{c.Alias} ({c.Name}) - {c.Ability}");
-        
-        
+        // foreach(var c in charactersWithAbilitiesMethod) WriteLine($"{c.Alias} ({c.Name}) - {c.Ability}");
 
+        int totalPower = statistics.Sum(s => s.Power);
         // WriteLine($"Poder total de todos los personajes: {totalPower}");
+
+        var avengersPower =
+            (from c in characters
+            join s in statistics on c.Id equals s.CharacterId
+            where c.Team == "Avengers"
+            select s.Power).Average();
+        
         // WriteLine($"Promedio de poder de los Avengers: {avengersPower:F2}");
-        // WriteLine("Cantidad de habilidades por personaje:");
+
+        var abilitiesByCharacter =
+            from c in characters
+            join a in abilities on c.Id equals a.CharacterId
+            group a by c.Alias
+            into groupAbilities
+            select new { Character = groupAbilities.Key, Count = groupAbilities.Count() };
+        
+        WriteLine("Cantidad de habilidades por personaje:");
+        
+        foreach(var character in abilitiesByCharacter) 
+            WriteLine($"{character.Character}: {character.Count} habilidades");
     }
 }
