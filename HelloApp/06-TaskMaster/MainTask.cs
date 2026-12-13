@@ -32,7 +32,7 @@ public static partial class Program
                     AddTask();
                     break;
                 case "3":
-                    // MarkAsCompleted();
+                    MarkAsCompleted();
                     break;
                 case "4":
                     // EditTask();
@@ -71,6 +71,20 @@ public static partial class Program
         {
             ForegroundColor = ConsoleColor.Red;
             WriteLine($"Ocurrió un error al añadir la tarea: {ex.Message}");
+        }
+    }
+
+    private static void MarkAsCompleted()
+    {
+        try
+        {
+            List<Task> tasks = _queries.MarkAsCompleted();
+            _fileActions.WriteFile(tasks);
+        }
+        catch (Exception ex)
+        {
+            ForegroundColor = ConsoleColor.Red;
+            WriteLine($"Ocurrió un error al marcar la tarea como completa: {ex.Message}");
         }
     }
 }

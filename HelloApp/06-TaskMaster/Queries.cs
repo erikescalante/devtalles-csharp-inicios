@@ -51,4 +51,41 @@ public class Queries(List<Task> tasks)
             return tasks;
         }
     }
+
+    public List<Task> MarkAsCompleted()
+    {
+        try
+        {
+            ResetColor();
+            Clear();
+            WriteLine("----------Marcar tarea como completa----------");
+            
+            Write("Id de tarea que desea marcar como completa: ");
+            string id = ReadLine()?.Trim() ?? "";
+
+            Task? t = tasks.Find(t => t.Id == id);
+            if (t is null)
+            {
+                ForegroundColor = ConsoleColor.Red;
+                WriteLine("No se encontró la tarea con el ID proporcionado");
+                ResetColor();
+                return tasks;
+            }
+
+            t.Completed = true;
+            t.ModifiedAt = DateTime.Now;
+            
+            ForegroundColor = ConsoleColor.Green;
+            WriteLine("Tarea marcada como completa exitosamente");
+            ResetColor();
+
+            return tasks;
+        }
+        catch (Exception ex)
+        {
+            ForegroundColor = ConsoleColor.Red;
+            WriteLine(ex.Message);
+            return tasks;
+        }
+    }
 }
