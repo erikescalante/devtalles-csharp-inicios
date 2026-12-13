@@ -1,8 +1,15 @@
 {
   "version": 2,
-  "dgSpecHash": "xW0c+sQDO4c=",
+  "dgSpecHash": "JUIsRVNTkEo=",
   "success": true,
   "projectFilePath": "/home/erik/devtalles-cursos/devtalles-csharp-inicios/HelloApp/HelloApp.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "/home/erik/.nuget/packages/betterconsoles.colors/1.1.1/betterconsoles.colors.1.1.1.nupkg.sha512",
+    "/home/erik/.nuget/packages/betterconsoles.core/1.2.0/betterconsoles.core.1.2.0.nupkg.sha512",
+    "/home/erik/.nuget/packages/betterconsoletables/2.0.5-rc1/betterconsoletables.2.0.5-rc1.nupkg.sha512",
+    "/home/erik/.nuget/packages/clawfoot.core/0.6.0/clawfoot.core.0.6.0.nupkg.sha512",
+    "/home/erik/.nuget/packages/clawfoot.extensions/0.6.0/clawfoot.extensions.0.6.0.nupkg.sha512",
+    "/home/erik/.nuget/packages/system.componentmodel.annotations/4.5.0/system.componentmodel.annotations.4.5.0.nupkg.sha512"
+  ],
   "logs": []
 }
