@@ -1,6 +1,10 @@
 namespace TaskMaster;
 public static partial class Program
 {
+    private static FileActions<Task> _fileActions  = new("./06-TaskMaster/tasks.json");
+    private static List<Task> _tasks = _fileActions.ReadFile();
+    private static Queries _queries = new (_tasks);
+    
     public static void TaskMaster()
     {
         Clear();
@@ -22,7 +26,7 @@ public static partial class Program
             switch (ReadLine()?.Trim())
             {
                 case "1":
-                    // ListTasks()
+                    _queries.ListTasks();
                     break;
                 case "2":
                     // AddTask();
