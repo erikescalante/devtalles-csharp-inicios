@@ -2,25 +2,33 @@
   {
     "Id": "05dc700",
     "Description": "Limpiar el cuarto",
-    "Completed": true,
     "CreatedAt": "2024-04-15T00:00:00",
-    "ModifiedAt": "2025-03-10T19:17:56.371587-04:00",
-    "Deleted": true
+    "ModifiedAt": "2025-03-10T20:17:56.371587-03:00",
+    "Deleted": true,
+    "Completed": true
   },
   {
     "Id": "f73d8fd",
     "Description": "Comer saludable",
-    "Completed": false,
     "CreatedAt": "2024-01-15T00:00:00",
     "ModifiedAt": "2024-01-15T00:00:00",
-    "Deleted": true
+    "Deleted": true,
+    "Completed": false
   },
   {
     "Id": "3f6c921",
     "Description": "Estudiar C#",
-    "Completed": false,
-    "CreatedAt": "2025-03-11T15:20:53.051415-04:00",
-    "ModifiedAt": "2025-03-12T13:16:17.74727-04:00",
-    "Deleted": false
+    "CreatedAt": "2025-03-11T16:20:53.051415-03:00",
+    "ModifiedAt": "2025-03-12T14:16:17.74727-03:00",
+    "Deleted": false,
+    "Completed": false
+  },
+  {
+    "Id": "f8d4ac2",
+    "Description": "Pintar el cuarto",
+    "CreatedAt": "2026-12-13T18:08:15.4955867-03:00",
+    "ModifiedAt": "2026-12-13T18:08:15.4955918-03:00",
+    "Deleted": false,
+    "Completed": false
   }
 ]

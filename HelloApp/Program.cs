@@ -75,7 +75,6 @@ public static partial class Program
         #endregion
         #region Sección 7
         TaskMaster.Program.TaskMaster();
-
         #endregion
     }
 }

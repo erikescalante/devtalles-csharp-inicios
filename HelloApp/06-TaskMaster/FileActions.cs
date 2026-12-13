@@ -20,7 +20,7 @@ public class FileActions<T>(string name)
         {
             string content = JsonSerializer.Serialize(data, _optionsWrite);
 
-            StreamWriter sw = new StreamWriter(FilePath);
+            var sw = new StreamWriter(FilePath);
             sw.Write(content);
             sw.Dispose();
 

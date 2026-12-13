@@ -29,7 +29,7 @@ public static partial class Program
                     _queries.ListTasks();
                     break;
                 case "2":
-                    // AddTask();
+                    AddTask();
                     break;
                 case "3":
                     // MarkAsCompleted();
@@ -59,5 +59,18 @@ public static partial class Program
             }
         }
     }
-
+    
+    private static void AddTask()
+    {
+        try
+        {
+            List<Task> tasks = _queries.AddTask();
+            _fileActions.WriteFile(tasks);
+        }
+        catch (Exception ex)
+        {
+            ForegroundColor = ConsoleColor.Red;
+            WriteLine($"Ocurrió un error al añadir la tarea: {ex.Message}");
+        }
+    }
 }
