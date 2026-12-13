@@ -8,6 +8,6 @@ public record Subscripcion(
     DateOnly FechaInicio,
     DateOnly? FechaCancelacion) : IIdentificable
 {
-    private bool EstaActiva => FechaCancelacion is null 
+    public bool EstaActiva => FechaCancelacion is null 
                                || FechaCancelacion > DateOnly.FromDateTime(DateTime.Today);
 }
