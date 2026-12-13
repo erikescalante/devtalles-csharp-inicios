@@ -192,6 +192,7 @@ public class Queries(List<Task> tasks)
                 ForegroundColor = ConsoleColor.Red;
                 WriteLine("No se encontraron tareas con el estado solicitado");
                 ResetColor();
+                return;
             }
 
             ForegroundColor = completed
@@ -201,6 +202,43 @@ public class Queries(List<Task> tasks)
             Table table = new("Id", "Descripción", "Estado");
             foreach (Task t in filteredTasks.Where(t => !t.Deleted))
                     table.AddRow(t.Id, t.Description, t.Completed ? "Completa" : "Pendiente");
+
+            table.Config = TableConfig.MySqlSimple();
+        
+            Write(table.ToString());
+            ReadKey();
+        }
+        catch (Exception ex)
+        {
+            ForegroundColor = ConsoleColor.Red;
+            WriteLine($"Ocurrió un error al filtrar las tareas: {ex.Message}");
+        }
+    }
+    
+    public void TasksByDescription()
+    {
+        Clear();
+        try
+        {
+            ResetColor();
+            WriteLine("-------------Tarea por descripción-------------");
+            Write("Ingrese la descripción de la tarea a buscar: ");
+            string? description = ReadLine()?.Trim();
+
+            List<Task> matchingTasks = tasks
+                .FindAll(t => description != null && t.Description.Contains(description, StringComparison.OrdinalIgnoreCase));
+            
+            if (matchingTasks.Count == 0)
+            {
+                ForegroundColor = ConsoleColor.Red;
+                WriteLine("No se encontraron tareas con la descripción proporcionada");
+                ResetColor();
+                return;
+            }
+            
+            Table table = new("Id", "Descripción", "Estado");
+            foreach (Task t in matchingTasks.Where(t => !t.Deleted))
+                table.AddRow(t.Id, t.Description, t.Completed ? "Completa" : "Pendiente");
 
             table.Config = TableConfig.MySqlSimple();
         

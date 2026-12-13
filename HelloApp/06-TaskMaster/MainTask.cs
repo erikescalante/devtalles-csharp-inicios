@@ -44,7 +44,7 @@ public static partial class Program
                     _queries.TasksByState();
                     break;
                 case "7":
-                    //TasksByDescription();
+                    _queries.TasksByDescription();
                     break;
                 case "8":
                     salir = true;
