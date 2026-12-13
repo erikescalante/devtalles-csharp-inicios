@@ -58,16 +58,21 @@ public static partial class Program
         // Visibility();
         // ShowEmployeesInfo();
         #endregion
-
-        #region MyRegion
+        #region Sección 5
         // HandleException();
         // Collections();
         // Linq();
         // LinqSimpleQueries();
         // AdvancedLinq.Program.AdvancedLinq();
-        SalesAnalysis();
-        
-        
+        // SalesAnalysis();
+        #endregion
+        #region Sección 6
+        // FileExample();
+        // DirectoryExample();
+        // PathExample();
+        // WriteFileExample();
+        ManageJsonFile.Program.ManageJsonFile();
+
         #endregion
     }
 }

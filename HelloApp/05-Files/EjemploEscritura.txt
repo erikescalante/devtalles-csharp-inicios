@@ -1,0 +1,4 @@
+Podemos escribir en un archivo
+La hora actual es: 18:28:11
+Esto se añadirá al final
+La hora actual es: 18:45:03
