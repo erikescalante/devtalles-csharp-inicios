@@ -3,7 +3,7 @@
     "Id": "05dc700",
     "Description": "Limpiar el cuarto",
     "CreatedAt": "2024-04-15T00:00:00",
-    "ModifiedAt": "2025-03-10T20:17:56.371587-03:00",
+    "ModifiedAt": "2026-12-13T19:37:26.2865466-03:00",
     "Deleted": false,
     "Completed": true
   },
@@ -27,7 +27,15 @@
     "Id": "f8d4ac2",
     "Description": "Pintar cuarto de baño",
     "CreatedAt": "2026-12-13T18:08:15.4955867-03:00",
-    "ModifiedAt": "2026-12-13T18:31:50.6374452-03:00",
+    "ModifiedAt": "2026-12-13T19:38:36.7339338-03:00",
+    "Deleted": false,
+    "Completed": false
+  },
+  {
+    "Id": "e9e575b",
+    "Description": "Hacer la cama",
+    "CreatedAt": "2026-12-13T19:45:49.2565708-03:00",
+    "ModifiedAt": "2026-12-13T19:46:10.2163235-03:00",
     "Deleted": false,
     "Completed": false
   }

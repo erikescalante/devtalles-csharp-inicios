@@ -41,7 +41,7 @@ public static partial class Program
                     RemoveTask();
                     break;
                 case "6":
-                    //TasksByState();
+                    _queries.TasksByState();
                     break;
                 case "7":
                     //TasksByDescription();
