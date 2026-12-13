@@ -88,4 +88,43 @@ public class Queries(List<Task> tasks)
             return tasks;
         }
     }
+    
+    public List<Task> EditTask()
+    {
+        try
+        {
+            ResetColor();
+            Clear();
+            WriteLine("----------------Modificar tarea----------------");
+            
+            Write("Id de tarea que desea modificar: ");
+            string id = ReadLine()?.Trim() ?? "";
+
+            Task? t = tasks.Find(t => t.Id == id);
+            if (t is null)
+            {
+                ForegroundColor = ConsoleColor.Red;
+                WriteLine("No se encontró la tarea con el ID proporcionado");
+                ResetColor();
+                return tasks;
+            }
+            Write("Nueva descripción de la tarea: ");
+            string description = ReadLine()?.Trim() ?? "";
+            
+            t.Description = description;
+            t.ModifiedAt = DateTime.Now;
+            
+            ForegroundColor = ConsoleColor.Green;
+            WriteLine("Tarea marcada modificada exitosamente");
+            ResetColor();
+
+            return tasks;
+        }
+        catch (Exception ex)
+        {
+            ForegroundColor = ConsoleColor.Red;
+            WriteLine(ex.Message);
+            return tasks;
+        }
+    }
 }
