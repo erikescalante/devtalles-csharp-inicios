@@ -4,7 +4,7 @@ public static partial class Program
 {
     private static void Main(string[] args)
     {
-        #region Sección 2 
+        #region Sección 2
         // Console.WriteLine("Hello, World!");
         // Variables();
         // Datatypes();
@@ -71,8 +71,10 @@ public static partial class Program
         // DirectoryExample();
         // PathExample();
         // WriteFileExample();
-        ManageJsonFile.Program.ManageJsonFile();
-
+        // ManageJsonFile.Program.ManageJsonFile();
+        #endregion
+        #region Sección 7
+        // ya la usarémos.
         #endregion
     }
 }
