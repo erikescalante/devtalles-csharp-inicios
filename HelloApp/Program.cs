@@ -74,7 +74,8 @@ public static partial class Program
         // ManageJsonFile.Program.ManageJsonFile();
         #endregion
         #region Sección 7
-        // ya la usarémos.
+        TaskMaster.Program.TaskMaster();
+
         #endregion
     }
 }

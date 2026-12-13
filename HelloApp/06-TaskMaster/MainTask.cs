@@ -1,13 +1,15 @@
-partial class Program
+namespace TaskMaster;
+public static partial class Program
 {
     public static void TaskMaster()
     {
-        bool salir = false;
+        Clear();
+        var salir = false;
         while (!salir)
         {
             ForegroundColor = ConsoleColor.White;
-            WriteLine("------Menú de tareas------");
-            WriteLine("\n1. Listar tareas");
+            WriteLine("\n------Menú de tareas------\n");
+            WriteLine("1. Listar tareas");
             WriteLine("2. Añadir tarea");
             WriteLine("3. Marcar tarea como completada");
             WriteLine("4. Editar tarea");
@@ -17,7 +19,7 @@ partial class Program
             WriteLine("8. Salir");
             Write("\nSeleccione una opción: ");
 
-            switch (ReadLine())
+            switch (ReadLine()?.Trim())
             {
                 case "1":
                     // ListTasks()
@@ -42,11 +44,13 @@ partial class Program
                     break;
                 case "8":
                     salir = true;
-                    Console.Clear();
+                    Clear();
                     break;
                 default:
-                    Console.Clear();
-                    Console.WriteLine("Opción no válida. Intente nuevamente.");
+                    Clear();
+                    ForegroundColor = ConsoleColor.Red;
+                    Write("Opción no válida. Intente nuevamente...");
+                    ResetColor();
                     break;
             }
         }
