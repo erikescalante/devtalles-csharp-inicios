@@ -38,7 +38,7 @@ public static partial class Program
                     EditTask();
                     break;
                 case "5":
-                    // RemoveTask();
+                    RemoveTask();
                     break;
                 case "6":
                     //TasksByState();
@@ -102,5 +102,18 @@ public static partial class Program
         }
     }
     
+    private static void RemoveTask()
+    {
+        try
+        {
+            List<Task> tasks = _queries.RemoveTask();
+            _fileActions.WriteFile(tasks);
+        }
+        catch (Exception ex)
+        {
+            ForegroundColor = ConsoleColor.Red;
+            WriteLine($"Ocurrió un error al eliminar tarea: {ex.Message}");
+        }
+    }
     
 }
