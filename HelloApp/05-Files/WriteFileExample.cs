@@ -19,4 +19,32 @@ public static partial class Program
         streamWriter.Dispose();
         WriteLine("Archivo creado y escrito exitosamente");
     }
+    
+    private static void WriteFileExample2()
+    {
+        List<string> lines =
+        [
+            "Hola",
+            "Mi",
+            "Nombre",
+            "Es",
+            "Erik",
+            "Escalante"
+        ];
+
+        const string path = "./05-Files/LastFile.txt";
+        // File.Create(path);
+        // Console.WriteLine("Archivo creado exitosamente!");
+        // Console.ReadLine();
+
+        var sw = new StreamWriter(path: path, append: false);
+        lines.ForEach(sw.WriteLine);
+        sw.Dispose();
+
+        var sr = new StreamReader(path: path);
+        string textFromFile = sr.ReadToEnd();
+        List<string> linesFromFile = [.. textFromFile.Split(" ")]; // Esto no sirve xd
+        // linesFromFile.ForEach(Console.WriteLine);
+        Console.WriteLine(linesFromFile[0]);
+    }
 }
