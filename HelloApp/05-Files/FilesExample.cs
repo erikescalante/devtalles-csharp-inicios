@@ -42,5 +42,6 @@ public static partial class Program
         List<string> linesFromFile = [.. File.ReadAllLines(filePath)];
         linesFromFile.ForEach(WriteLine);
         
+        File.Copy(sourceFileName: filePath, destFileName: newFilePath, overwrite: true);
     }
 }
