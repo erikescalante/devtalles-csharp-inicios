@@ -71,9 +71,9 @@ public static partial class Program
         // DirectoryExample();
         // PathExample();
         // WriteFileExample();
-        // ManageJsonFile.Program.ManageJsonFile();
+        ManageJsonFile.Program.ManageJsonFile();
         // FileExample2();
-        WriteFileExample2();
+        // WriteFileExample2();
         #endregion
         #region Sección 7
         // TaskMaster.Program.TaskMaster();
