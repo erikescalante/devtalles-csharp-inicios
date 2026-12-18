@@ -38,10 +38,11 @@ public static partial class Program
             "Escalante"
         ];
         File.WriteAllLines(filePath, lines);
-        ReadLine();
         List<string> linesFromFile = [.. File.ReadAllLines(filePath)];
         linesFromFile.ForEach(WriteLine);
         
+        if(File.Exists(newFilePath)) 
+            File.Delete(newFilePath);
         File.Copy(sourceFileName: filePath, destFileName: newFilePath, overwrite: true);
     }
 }
