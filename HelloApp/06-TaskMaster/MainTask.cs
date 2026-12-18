@@ -115,5 +115,4 @@ public static partial class Program
             WriteLine($"Ocurrió un error al eliminar tarea: {ex.Message}");
         }
     }
-    
 }
