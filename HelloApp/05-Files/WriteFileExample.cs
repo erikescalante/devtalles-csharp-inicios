@@ -39,7 +39,7 @@ public static partial class Program
 
         var sw = new StreamWriter(path: path, append: false);
         lines.ForEach(sw.WriteLine);
-        sw.Dispose();
+        sw.Dispose();   
 
         var sr = new StreamReader(path: path);
         string textFromFile = sr.ReadToEnd();

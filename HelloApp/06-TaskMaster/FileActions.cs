@@ -23,6 +23,7 @@ public class FileActions<T>(string name)
             var sw = new StreamWriter(FilePath);
             sw.Write(content);
             sw.Dispose();
+            // File.WriteAllText(FilePath, content); // Alternativa más concisa a las 3 líneas de código de arriba
 
             ForegroundColor = ConsoleColor.Green;
             WriteLine("¡Cambios guardados con exito!");
@@ -46,6 +47,7 @@ public class FileActions<T>(string name)
             string rawData = sr.ReadToEnd();
             List<T> data = JsonSerializer.Deserialize<List<T>>(rawData, _optionsRead)!;
             sr.Dispose();
+            // string rd = File.ReadAllText(FilePath); // Lo mismo que en WriteFile
             return data;
         }
         catch (IOException ex)
